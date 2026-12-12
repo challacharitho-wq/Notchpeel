@@ -5,7 +5,17 @@
 
 ---
 
-##   Features
+## Download
+
+[![Download for Windows](https://img.shields.io/github/v/release/challacharitho-wq/Notchpeel?label=Download%20for%20Windows&style=for-the-badge&color=111111&logo=windows)](https://github.com/challacharitho-wq/Notchpeel/releases/latest)
+
+1. Go to the [Latest Release](https://github.com/challacharitho-wq/Notchpeel/releases/latest).
+2. Download **`Notch Setup 1.0.0.exe`** (Windows 10/11, 64-bit).
+3. Run the installer. *(If Windows SmartScreen appears because the installer is unsigned, click **More info → Run anyway**.)*
+
+---
+
+## Features
 
 ### 1. The Dynamic Notch Overlay
 - **Docked at Top-Center**: Sits right below your physical webcam lens so your audience perceives direct eye contact.
