@@ -1,13 +1,13 @@
-# Notch 🪟🎙️
+# Notch 
 > **Aesthetic MacBook-Style Dynamic Island Teleprompter for Windows**
 
 **Notch** is a desktop teleprompter for Windows engineered to dock directly at the top-center bezel of your screen right under your webcam. It lets you deliver speeches, YouTube videos, webinars, and executive presentations with complete confidence while maintaining eye contact with your camera.
 
 ---
 
-## ✨ Key Features
+##   Features
 
-### 1. 🏝️ The Dynamic Notch Overlay
+### 1. The Dynamic Notch Overlay
 - **Docked at Top-Center**: Sits right below your physical webcam lens so your audience perceives direct eye contact.
 - **Dynamic Island State Transitions**: Collapses into an unobtrusive pill when idle, and expands with smooth spring animations when teleprompting begins.
 - **Glassmorphic Aesthetics**: Modern dark blur glass, soft drop shadow, custom corner radius, and flat top flush against the display bezel.
@@ -16,7 +16,7 @@
 - **Reposition & Snap**: Drag anywhere on screen, with a one-click "Snap to Top Center" reset.
 - **Multi-Monitor Support**: Switch docking to any connected display with automatic resolution scaling.
 
-### 2. 📜 60FPS Teleprompter Engine
+### 2.  60FPS Teleprompter Engine
 - **Pixel-Perfect Auto-Scroll**: Driven by sub-pixel `requestAnimationFrame` at 60fps for zero flicker and stutter-free pacing.
 - **Spotlight Line Focus**: Current line highlighted with subtle glow; past lines dimmed and upcoming lines softened.
 - **3-2-1 Visual Countdown**: Pulse countdown before scrolling begins to ensure composure.
@@ -30,13 +30,13 @@
   - `[SMILE]` (Pink)
   - `[EMPHASIZE]` (Violet)
 
-### 3. 🤖 AI Speechwriter & Presentation Coach
+### 3. AI Speechwriter & Presentation Coach
 - **Multi-Provider Support**: Google Gemini (1.5 Flash), OpenAI (GPT-4o), and Anthropic Claude (3.5 Haiku).
 - **Windows SafeStorage Encryption**: API keys encrypted via native OS credential APIs (`safeStorage`).
 - **File to Spoken Script Generator**: Ingest PPTX (extracts slides and speaker notes), PDF, DOCX, Markdown, or TXT and transform them into spoken-style scripts with customizable tone, duration, audience, and slide markers.
 - **Interactive AI Assistant**: Built-in chat to shorten, expand, boost energy, simplify, or fix cadence with one-click script insertion.
 
-### 4. 🎛️ Settings Studio & Script Library
+### 4.  Settings Studio & Script Library
 - **Live Interactive Preview**: Real-time preview card reflects size, fonts, dimming, and colors instantly.
 - **Font & Size Customization**: Inter, Poppins, Roboto Mono, OpenDyslexic, and System UI fonts with line height and letter spacing sliders.
 - **Presets**: Small, Medium, Large, and Custom notch sizes.
@@ -44,7 +44,7 @@
 
 ---
 
-## ⌨️ Global Shortcuts
+## Global Shortcuts
 
 | Action | Hotkey | Description |
 | :--- | :--- | :--- |
@@ -59,7 +59,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Electron 33+**: Desktop windowing, multi-monitor display metrics, global hotkeys, Windows tray, safe storage, and native file dialogue.
 - **React 18 + TypeScript**: Strict type safety and reactive UI state.
@@ -71,7 +71,7 @@
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 Notchpeel/
@@ -100,7 +100,7 @@ Notchpeel/
 
 ---
 
-## 🚀 How to Run & Develop
+##  How to Run & Develop
 
 ### Prerequisites
 - Node.js v20+ (tested on Node 20 & 26)
@@ -124,7 +124,7 @@ node tests/verify-all.mjs
 
 ---
 
-## 📦 How to Build Windows Installer (.exe)
+## How to Build Windows Installer (.exe)
 
 To generate the standalone Windows installer:
 ```bash
@@ -138,7 +138,7 @@ This will:
 
 ---
 
-## 💡 Presenter Tips
+##  Presenter Tips
 
 1. **Camera Alignment**: Align the Notch's top cutout directly under your physical webcam lens.
 2. **Speed Calibration**: Set your reading pace to **130–150 WPM** for natural spoken delivery.
