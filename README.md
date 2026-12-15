@@ -1,6 +1,8 @@
-# Notchpeel
+﻿# Notchpeel
 
 Windows desktop teleprompter anchored to the top center of the screen so presenters can read scripts near the webcam without losing eye contact.
+
+Release installer: https://github.com/challacharitho-wq/Notchpeel/releases/tag/v1.0.0
 
 ## Problem it solves
 
@@ -60,3 +62,4 @@ Capture the overlay running above a video call or slide deck and save it as `doc
 - Add an `npm test` script and a PR workflow in `.github/workflows/` running `npm run lint` and `tests/verify-all.mjs`.
 - Add global hotkeys for play, pause, and scroll speed so presenters never need to click into the overlay.
 - Package a portable binary alongside the installer for users without admin rights.
+
